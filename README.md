@@ -17,9 +17,68 @@ A simple, modern web application for duplicating PDF pages. Clone and multiply P
 2. **Configure Options** - Choose the number of copies per page and arrangement order
 3. **Download Result** - Click the clone button and download your duplicated PDF
 
+## Getting Started
+
+### Running the Application
+
+Since ClonePDF is a pure front-end application with no build process, you have several easy options to run it:
+
+#### Option 1: Direct File Opening
+Simply double-click `index.html` or open it directly in your browser:
+```bash
+# On macOS
+open index.html
+
+# On Linux
+xdg-open index.html
+
+# On Windows
+start index.html
+```
+
+#### Option 2: Using a Local Web Server (Recommended)
+For the best experience, serve the files using a local web server:
+
+**Using Python:**
+```bash
+# Python 3
+python -m http.server 8000
+
+# Python 2
+python -m SimpleHTTPServer 8000
+```
+Then open `http://localhost:8000` in your browser.
+
+**Using Node.js (with npx):**
+```bash
+npx serve
+# or
+npx http-server
+```
+
+**Using PHP:**
+```bash
+php -S localhost:8000
+```
+
+**Using VS Code:**
+Install the "Live Server" extension and right-click on `index.html` → "Open with Live Server"
+
+#### Option 3: Drag and Drop
+Simply drag the `index.html` file into an open browser window.
+
+### Requirements
+- A modern web browser (Chrome, Firefox, Safari, Edge)
+- No installation or dependencies needed
+- No internet connection required (after initial load)
+
 ## Usage
 
-Simply open `index.html` in any modern web browser. No installation or build process required!
+1. Open the application using any of the methods above
+2. Upload your PDF file by dragging and dropping or using the file picker
+3. Configure your cloning options
+4. Click "Clone PDF" to process
+5. Download your duplicated PDF
 
 ## Options
 
